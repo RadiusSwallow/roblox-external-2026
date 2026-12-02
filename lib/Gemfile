@@ -1,0 +1,4 @@
+# roblox-external-2026 gems (build yz8b-6bcf57)
+source "https://rubygems.org"
+
+gem "rspec"
