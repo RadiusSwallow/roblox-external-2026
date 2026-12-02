@@ -1,0 +1,7 @@
+# yz8b-6bcf57
+.DS_Store
+Thumbs.db
+.bundle/
+*.user
+*.class
+tmp/
